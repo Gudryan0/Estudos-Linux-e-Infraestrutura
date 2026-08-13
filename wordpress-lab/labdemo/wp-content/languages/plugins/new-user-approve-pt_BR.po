@@ -1,0 +1,277 @@
+# Translation of Plugins - New User Approve - Stable (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - New User Approve - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2021-03-02 11:28:25+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - New User Approve - Stable (latest release)\n"
+
+#: includes/messages.php:193
+msgid "Thank You"
+msgstr "Obrigado"
+
+#: includes/messages.php:179
+msgid "Hello,"
+msgstr "Olá,"
+
+#: includes/messages.php:188
+msgid "The administrator will review the information that has been submitted after which they will either approve or deny your request. You will receive an email with the instructions on what you will need to do next."
+msgstr "O adminstrador irá avaliar as informações que foram enviadas e, em seguida, ele aprovará ou negará seu cadastro. Você receberá um e-mail com as instruções sobre o que será necessário fazer a seguir."
+
+#: includes/messages.php:182
+msgid "Thank you for registering on our site. We have successfully received your request and is currently pending for approval."
+msgstr "Obrigado por se cadastrar em nosso site. Nós recebemos sua solicitação e está atualmente esperando por aprovação."
+
+#. translators: %s is for blogname of wp  welcome email subject.
+#. translators: %s is for blogname of woo welcome email subject.
+#: class-pw-new-user-approve.php:920 class-pw-new-user-approve.php:942
+msgid "Your registration is pending for approval - [%s]"
+msgstr "Seu cadastro está esperando por aprovação - [%s]"
+
+#. Author URI of the plugin
+#: new-user-approve.php
+msgid "https://newuserapprove.com/"
+msgstr "https://newuserapprove.com/"
+
+#. Plugin URI of the plugin
+#: new-user-approve.php
+msgid "http://newuserapprove.com/"
+msgstr "http://newuserapprove.com/"
+
+#: class-pw-new-user-approve.php:1141
+msgid "Pending Approval"
+msgstr "Aprovação pendente"
+
+#. Plugin Name of the plugin
+#. Author of the plugin
+#: new-user-approve.php class-pw-new-user-approve.php:227
+#: class-pw-new-user-approve.php:228
+#: includes/class-pw-new-user-approve-admin-approve.php:85
+#: includes/class-pw-new-user-approve-admin-approve.php:94
+#: includes/class-pw-new-user-approve-admin-approve.php:103
+#: includes/class-pw-new-user-approve-admin-approve.php:112
+#: includes/class-pw-new-user-approve-admin-approve.php:128
+msgid "New User Approve"
+msgstr "New User Approve"
+
+#: class-pw-new-user-approve.php:757
+#: includes/class-pw-new-user-approve-admin-approve.php:95 build/index.js:145
+msgid "Users"
+msgstr "Usuários"
+
+#. translators: %s is for WordPress version.
+#: class-pw-new-user-approve.php:316
+msgid "New User Approve requires WordPress %s or newer."
+msgstr "New User Approve requer o WordPress %s ou mais recente."
+
+#: includes/class-pw-new-user-approve-user-list.php:653
+msgid "-- Status --"
+msgstr "-- Status --"
+
+#: includes/class-pw-new-user-approve-user-list.php:286
+#: includes/class-pw-new-user-approve-user-list.php:296
+msgid "View all users"
+msgstr "Ver todos os usuários"
+
+#: includes/class-pw-new-user-approve-user-list.php:272
+msgid "Filter"
+msgstr "Filtrar"
+
+#: includes/class-pw-new-user-approve-user-list.php:225 build/index.js:74
+#: build/index.js:124 build/index.js:127 build/index.js:133 build/index.js:139
+msgid "Status"
+msgstr "Status"
+
+#: includes/messages.php:133
+msgid "{username} ({user_email}) has requested a username at {sitename}"
+msgstr "{username} ({user_email}) solicitou um nome de usuário em {sitename}"
+
+#: includes/messages.php:70
+msgid "You will receive an email with instructions on what you will need to do next. Thanks for your patience."
+msgstr "Você receberá um e-mail com instruções do que precisará fazer em seguida. Obrigado pela paciência."
+
+#: includes/messages.php:18
+msgid "You have been approved to access {sitename}"
+msgstr "Você foi aprovado para acessar {sitename}"
+
+#. translators: %s for new password of user.
+#: includes/class-nua-email-template-tags.php:465
+msgid "Password: %s"
+msgstr "Senha: %s"
+
+#. translators: %s is for username.
+#: includes/class-nua-email-template-tags.php:367
+msgid "Username: %s"
+msgstr "Nome de usuário: %s"
+
+#: includes/class-nua-email-template-tags.php:332
+msgid "Generates the password for the user to add to the email"
+msgstr "Gera a senha para o usuário adicionar ao e-mail"
+
+#: includes/class-nua-email-template-tags.php:305
+msgid "The URL to approve/deny users"
+msgstr "A URL para aprovar/negar usuários"
+
+#: includes/class-nua-email-template-tags.php:299
+msgid "Your site URL"
+msgstr "A URL do seu site"
+
+#: includes/class-nua-email-template-tags.php:293
+msgid "Your site name"
+msgstr "Nome do seu site"
+
+#: includes/class-nua-email-template-tags.php:284
+msgid "The user's email address"
+msgstr "O endereço de e-mail do usuário"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:571
+#: includes/class-pw-new-user-approve-user-list.php:252 build/index.js:124
+msgid "pending"
+msgstr "pendente"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:569
+#: includes/class-pw-new-user-approve-user-list.php:250 build/index.js:124
+msgid "denied"
+msgstr "negado"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:567
+#: includes/class-pw-new-user-approve-user-list.php:248 build/index.js:124
+msgid "approved"
+msgstr "aprovado"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:516
+#: includes/class-pw-new-user-approve-admin-approve.php:523
+#: includes/class-pw-new-user-approve-user-list.php:202
+#: includes/class-pw-new-user-approve-user-list.php:436
+#: includes/class-pw-new-user-approve-user-list.php:444 build/index.js:124
+#: build/index.js:130 build/index.js:136
+msgid "Deny"
+msgstr "Negar"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:492
+#: includes/class-pw-new-user-approve-admin-approve.php:499
+#: includes/class-pw-new-user-approve-user-list.php:196
+#: includes/class-pw-new-user-approve-user-list.php:419
+#: includes/class-pw-new-user-approve-user-list.php:427 build/index.js:124
+#: build/index.js:136 build/index.js:142
+msgid "Approve"
+msgstr "Aprovar"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:473
+msgid "email:"
+msgstr "e-mail:"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:361
+msgid "E-mail"
+msgstr "E-mail"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:360
+msgid "Name"
+msgstr "Nome"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:359 build/index.js:145
+msgid "Username"
+msgstr "Nome de usuário"
+
+#. Description of the plugin
+#: new-user-approve.php
+msgid "Allow administrators to approve users once they register. Only approved users will be allowed to access the site. For support, please go to the <a href=\"http://wordpress.org/support/plugin/new-user-approve\">support forums</a> on wordpress.org."
+msgstr "Permite que administradores aprovem usuários assim que eles se cadastrarem. Somente usuários aprovados terão permissão para acessar o site. Para obter suporte, acesse os <a href=\"http://wordpress.org/support/plugin/new-user-approve\">fóruns de suporte</a> em wordpress.org."
+
+#. translators: %s is for blogname of denied email subject.
+#: class-pw-new-user-approve.php:1054
+msgid "[%s] Registration Denied"
+msgstr "[%s] Cadastro negado"
+
+#. translators: %s is for blogname of approved email subject.
+#: class-pw-new-user-approve.php:1012
+msgid "[%s] Registration Approved"
+msgstr "[%s] Cadastro aprovado"
+
+#. translators: [%s] is for blogname in admin approve email subject.
+#: class-pw-new-user-approve.php:817
+msgid "[%s] User Approval"
+msgstr "[%s] Aprovação de usuário"
+
+#: includes/class-pw-new-user-approve-user-list.php:675
+msgid "If user has access to sign in or not."
+msgstr "Se o usuário tem acesso para entrar ou não."
+
+#: includes/class-pw-new-user-approve-user-list.php:639
+msgid "Access Status"
+msgstr "Status do acesso"
+
+#: includes/messages.php:160
+msgid "After you register, your request will be sent to the site administrator for approval. You will then receive an email with further instructions."
+msgstr "Depois de se cadastrar, sua solicitação será enviada ao administrador do site para aprovação. Você receberá então um e-mail com mais instruções."
+
+#: includes/messages.php:111
+msgid "Welcome to {sitename}. This site is accessible to approved users only. To be approved, you must first register."
+msgstr "Boas-vindas a {sitename}. Este site é acessível apenas para usuários aprovados. Para ser aprovado, você deve primeiro se cadastrar."
+
+#: includes/messages.php:63
+msgid "An email has been sent to the site administrator. The administrator will review the information that has been submitted and either approve or deny your request."
+msgstr "Um e-mail foi enviado ao administrador do site. Ele irá revisar as suas informações e então aprovar ou não a sua solicitação."
+
+#: includes/messages.php:43
+msgid "You have been denied access to {sitename}."
+msgstr "Você teve o acesso negado a {sitename}."
+
+#: includes/messages.php:23
+msgid "To set or reset your password, visit the following address:"
+msgstr "Para definir ou redefinir sua senha, use o seguinte endereço:"
+
+#: includes/class-nua-email-template-tags.php:323
+msgid "The URL for a user to set/reset their password"
+msgstr "A URL para o usuário definir/redefinir a senha dele"
+
+#: includes/class-nua-email-template-tags.php:314
+msgid "The URL to login to the site"
+msgstr "A URL para acessar o site"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:331 build/index.js:139
+msgid "Denied Users"
+msgstr "Usuários negados"
+
+#: includes/class-pw-new-user-approve-admin-approve.php:340 build/index.js:127
+msgid "Approved Users"
+msgstr "Usuários aprovados"
+
+#. translators: %1$s is for user admin page url and %2$s for hide notice url.
+#: includes/class-pw-new-user-approve-admin-approve.php:642
+msgid "You can now update user status on the <a href=\"%1$s\">users admin page</a>. | <a href=\"%2$s\">Hide Notice</a>"
+msgstr "Agora você pode atualizar o status do usuário na <a href=\"%1$s\">página de administração de usuários</a>. | <a href=\"%2$s\">Ocultar aviso</a>"
+
+#: class-pw-new-user-approve.php:1137
+msgid "Registration successful."
+msgstr "Cadastro realizado."
+
+#: class-pw-new-user-approve.php:1177
+msgid "<strong>ERROR</strong>: User has not been approved."
+msgstr "<strong>Erro</strong>: o usuário não foi aprovado."
+
+#. translators: %s is for admin email.
+#: class-pw-new-user-approve.php:911
+msgid "<strong>ERROR</strong>: Couldn&#8217;t register you... please contact the <a href=\"mailto:%s\">webmaster</a> !"
+msgstr "<strong>Erro</strong>: não foi possível cadastrar você... contate o <a href=\"mailto:%s\">webmaster</a>!"
+
+#: class-pw-new-user-approve.php:464
+msgid "<strong>ERROR</strong>: Your account has been denied access to this site."
+msgstr "<strong>Erro</strong>: a sua conta teve o acesso negado a este site."
+
+#: class-pw-new-user-approve.php:461
+msgid "<strong>ERROR</strong>: Your account is still pending approval."
+msgstr "<strong>Erro</strong>: a sua conta ainda está com a aprovação pendente."
+
+#: includes/messages.php:139
+msgid "To approve or deny this user access to {sitename} go to"
+msgstr "Para aprovar ou negar o acesso deste usuário a {sitename} acesse"
+
+#: includes/class-nua-email-template-tags.php:275
+msgid "The user's username on the site as well as the Username label"
+msgstr "O nome de usuário no site, bem como o rótulo do nome de usuário"

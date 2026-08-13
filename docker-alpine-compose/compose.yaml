@@ -1,0 +1,23 @@
+services:
+
+  alpine1dfc:
+    build: .
+    container_name: alpine1dfc
+    volumes:
+      - dados1:/dados
+
+  alpine2dfc:
+    build: .
+    container_name: alpine2dfc
+    volumes:
+      - dados2:/dados
+  alpine3dfc:
+    build: .
+    container_name: alpine3dfc
+    volumes:
+      - dados3:/dados
+
+volumes:
+  dados1:
+  dados2:
+  dados3:

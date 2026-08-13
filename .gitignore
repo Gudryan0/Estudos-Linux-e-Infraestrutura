@@ -1,0 +1,52 @@
+# Arquivos pessoais da máquina
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.lesshst
+
+# Diretórios pessoais
+.cache/
+.config/
+.local/
+.ssh/
+.ansible/
+
+# Segredos e configurações locais
+.env
+.env.*
+!.env.example
+
+# Dumps de banco de dados
+*.sql
+*.sql.gz
+
+# Backups e arquivos compactados
+*.zip
+*.tar
+*.tar.gz
+*.bak
+*.backup
+
+# Chaves privadas
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+*~
+
+# Conteúdo enviado pelo WordPress
+wordpress-lab/labdemo/wp-content/uploads/
+
+# Dump do banco
+wordpress-lab/labdemo.sql
+
+# Backup compactado do laboratório
+wordpress-lab/labdemo_2.zip

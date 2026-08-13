@@ -1,0 +1,10 @@
+services:
+  mariadb:
+    build: .
+    environment:
+      MARIADB_ROOT_PASSWORD: 123
+    volumes:
+      - db_data:/var/lib/mysql
+
+volumes:
+  db_data:

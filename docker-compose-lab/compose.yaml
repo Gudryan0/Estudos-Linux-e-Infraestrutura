@@ -1,0 +1,8 @@
+services:
+  alpine:
+    build: .
+    volumes:
+      - dados:/dados
+
+volumes:
+  dados:
